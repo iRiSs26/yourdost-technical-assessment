@@ -1,4 +1,4 @@
-import React, { useState, useEffect } from 'react';
+import { useState, useEffect } from 'react';
 import './App.css';
 
 interface User {
@@ -7,14 +7,6 @@ interface User {
   first_name: string;
   last_name: string;
   avatar: string;
-}
-
-interface ApiResponse {
-  data: User[];
-  page: number;
-  per_page: number;
-  total: number;
-  total_pages: number;
 }
 
 function App() {
